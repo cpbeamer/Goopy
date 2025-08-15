@@ -2629,10 +2629,10 @@ negotiator@^0.6.3:
   resolved "https://registry.yarnpkg.com/negotiator/-/negotiator-0.6.3.tgz#58e323a72fedc0d6f9cd4d31fe49f51479590ccd"
   integrity sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==
 
-ngx-filesize@^3.0.2:
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/ngx-filesize/-/ngx-filesize-3.0.2.tgz#aab5ce9ce6eaa421f0393447d9c01653f3839a2c"
-  integrity sha512-0h1gzcQYeNcGzDVcQcdhKK8RCrXdIXn4foT/DcXRwoht0KL3FQemJFKZowZmXESL7cnLlETaeRSnsHuqfchoWg==
+ngx-filesize@^3.0.6:
+  version "3.0.6"
+  resolved "https://registry.yarnpkg.com/ngx-filesize/-/ngx-filesize-3.0.6.tgz#28f1fb20a6396602000e384d35d09284ce5c1166"
+  integrity sha512-wIZJeE9x8ovYJDaxmCfaJvVf2T0q1q8XkiceTmSgPFj0di0MCGPVErW1z6sk/T6Wk7SH9OWs5/Wf3dZDH8T5GQ==
   dependencies:
     tslib "^2.3.0"
 
