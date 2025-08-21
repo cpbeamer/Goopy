@@ -3621,10 +3621,10 @@ run-queue@^1.0.0, run-queue@^1.0.3:
   dependencies:
     aproba "^1.1.1"
 
-russh@0.1.24:
-  version "0.1.24"
-  resolved "https://registry.yarnpkg.com/russh/-/russh-0.1.24.tgz#dce27a3bc63eb78024db60e6767bc80cbf523b9a"
-  integrity sha512-lLMtXHJKL5uwRxwoFNDx71T7+qCXiL80qyGCRgQjYMV10gaW2AlI6mqcz3FVH8dXvdgK2ZE8DuSwlhCBK7schA==
+russh@0.1.25:
+  version "0.1.25"
+  resolved "https://registry.yarnpkg.com/russh/-/russh-0.1.25.tgz#db714c39c8098cca5244158b558112b79f7c0ffc"
+  integrity sha512-cHNmEDJIpuPQ3WvOhRWS9ogtx3h8OJ+bthRP4rmSiTPeZa2dLcbmFn2jeQy3x06fMDpeKM90gv/0+k9/XgXAPA==
   dependencies:
     "@napi-rs/cli" "^2.18.3"
 
